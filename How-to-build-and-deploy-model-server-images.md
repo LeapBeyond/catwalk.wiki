@@ -158,3 +158,24 @@ services:
       - /path/to/vol1:/vol1
       - /path/to/vol2:/vol2
 ```
+
+```yaml
+$ catwalk deploy-prep --help
+Usage: catwalk deploy-prep [OPTIONS]
+
+Options:
+  -m, --model-path TEXT        The path to the model directory we're working
+                               with  [default: .]
+  -p, --server-port INTEGER    Specifies the port Flask will listen on.
+                               [default: 9090]
+  -c, --server-config TEXT     Specifies the path to the server's
+                               configuration.
+  -r, --docker-registry TEXT   Specifies the Docker repo this image is tagged
+                               against.  [default: localhost:5000]
+  -d, --deploy-mode [compose]  The deploy mode controls where we are deploying
+                               to. For now, the only option is `compose`.
+                               [default: compose]
+  -v, --volumes TEXT           Adds extra volume mounts to the deployed
+                               container.
+  --help                       Show this message and exit.
+```
