@@ -20,7 +20,7 @@ The base image includes all the examples and serves the rng example model by def
 
 ```bash
 $ docker run --rm -p 9090:9090 ${DOCKER_TAG}
-``
+```
 
 You can serve any example model by setting the `MODEL_PATH` environment variable:
 
