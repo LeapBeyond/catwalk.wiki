@@ -45,14 +45,6 @@ Model servers also have `/status` and `/info` end points.
 Both are GET requests, and one returns a `200` if the server is healthy, while the other returns the information
 contained in `model.yml`.
 
-## Changing the default port
-
-The default port for `catwalk` is 9090. You can, of course, set this to whatever you wish using the `--port` option:
-
-```bash
-$ catwalk server --debug --port 9091
-```
-
 ## Sending arbitrary extra data
 
 Sometimes in a stateless API chain you would like to send some additional data along with the request.
@@ -65,6 +57,14 @@ E.g. for the RNG example:
 $ curl -H "Content-Type: application/json" \
     -d '{"extra_data": {"foo": "bar"}, "input": {"seed": 0, "seed_version": 2, "mu": 0.0, "sigma": 1.0}}' \
     http://localhost:9090/predict
+```
+
+## Changing the default port
+
+The default port for `catwalk` is 9090. You can, of course, set this to whatever you wish using the `--port` option:
+
+```bash
+$ catwalk server --debug --port 9091
 ```
 
 ## Server configuration
