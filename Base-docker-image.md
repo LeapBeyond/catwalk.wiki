@@ -27,3 +27,13 @@ You can serve any example model by setting the `MODEL_PATH` environment variable
 ```bash
 $ docker run --rm -p 9090:9090 --env MODEL_PATH=catwalk/example_models/batch ${DOCKER_TAG}
 ```
+
+## Disabling the model tests
+
+By default, the `catwalk serve` command will run the `test-model` and `test-server` tests before starting up. This has the advantage that a server will not start unless the tests pass, but can also slow startup time, especially if  your model provides a lot of test cases.
+
+To disable the tests, simply set `RUN_TESTS=false`.
+
+```bash
+$ docker run --rm -p 9090:9090 --env RUN_TESTS=false ${DOCKER_TAG}
+```
