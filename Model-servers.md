@@ -67,6 +67,31 @@ $ curl -H "Content-Type: application/json" \
     http://localhost:9090/predict
 ```
 
+## Server configuration
+
+The server can load a YAML configuration file, which controls various parameters such as logging level and
+SSL. Once creates, server configuration should be set via the `--server-config` option:
+
+```bash
+$ catwalk serve --debug --server-config /path/to/config.yml
+```
+
+### Enabling HTTPS (SSL) support
+
+The REST API is over http by default, to enable https, add the following to the config file:
+
+```yaml
+server:
+  ssl:
+    enabled: true
+    cert: /path/to/cert.pem
+    key: /path/to/key.pem
+```
+
+Where `/path/to/cert.pem` (CA cert) and `/path/to/key.pm` (private key) are replaced with the correct locations.
+
+When running the dockerized server (e.g. in a deployment) the `certs` folder should be mounted on the container at the path specified in the config file.
+
 ## Running a production server
 
 The server is implemented with Flask, but Flask's own development server is not safe or scalable for production.
@@ -94,24 +119,3 @@ $ export SERVER_PORT=<some port number>
 $ export RUN_TESTS=false
 $ catwalk serve
 ```
-
-## Server configuration
-
-The server can load a YAML configuration file, which controls various parameters such as logging level and
-SSL. 
-
-### Enabling HTTPS (SSL) support
-
-The REST API is over http by default, to enable https, add the following to the config file:
-
-```yaml
-server:
-  ssl:
-    enabled: true
-    cert: /path/to/cert.pem
-    key: /path/to/key.pem
-```
-
-Where `cert.pem` (CA cert) and `key.pm` (private key) are replaced with the correct locations.
-
-When running the dockerized server (e.g. in a deployment) the `certs` folder should be mounted on the container at the path specified in the config file.
