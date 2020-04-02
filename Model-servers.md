@@ -8,7 +8,16 @@ To run the server, use the `serve` command, like so:
 $ catwalk serve --model-path /path/to/your/model --debug
 ```
 
-The `--debug` flag runs a Flask development server, which you can hit with some requests using curl.
+The `--debug` flag runs a Flask development server, avoid the production-ready nginx and gUnicorn stack (see below).
+
+### Disabling the tests
+
+By default, `catwalk` will run the model and server tests before starting the server itself.
+You can disable this with the `--no-run-tests` option.
+
+## Sending requests
+
+The server can be hit with requests using curl (or any other REST tool).
 
 E.g. for the RNG example:
 
@@ -108,7 +117,7 @@ $ catwalk serve --model-path /path/to/model
 
 Note that this command is the same as the development server, but without the `--debug` flag.
 
-### Using environment variables in production
+### Using environment variables
 
 `catwalk serve` can use environment variables to set arguments such as model path, config path and server port.
 
