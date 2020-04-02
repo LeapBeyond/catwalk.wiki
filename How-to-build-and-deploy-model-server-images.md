@@ -56,6 +56,8 @@ Options:
 
 This image can be simply built with the `catwalk build` command. This will build the image and push to the docker registry. The docker image tag is automatically defined by the model name and version number in the `model.yml` file.
 
+Here are the options available for `catwalk build`:
+
 ```bash
 $ catwalk build --help
 Usage: catwalk build [OPTIONS]
@@ -132,6 +134,8 @@ services:
 
 > Note that the config file can be specified as a relative path, and catwalk will create the absolute path for you.
 
+Once this file has been created, the server can be started by simply calling `docker-compose up`.
+
 ### Additional volumes
 
 Multiple additional volumes can be specified with the `--volumes` option:
@@ -158,6 +162,8 @@ services:
       - /path/to/vol1:/vol1
       - /path/to/vol2:/vol2
 ```
+
+Here are all the options available for `catwalk deploy-prep`:
 
 ```yaml
 $ catwalk deploy-prep --help
