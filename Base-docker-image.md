@@ -6,13 +6,9 @@ This image sets up the python environment including pre-installing the `catwalk`
 To build and push this image, use the following commands:
 
 ```bash
-$ export CATWALK_VERSION=<version>
-$ export DOCKER_REGISTRY=localhost:5000
-$ export DOCKER_TAG=${DOCKER_REGISTRY}/catwalk:${CATWALK_VERSION}
+$ source .env
 $ docker build . -t ${DOCKER_TAG} && docker push ${DOCKER_TAG}
 ```
-
-The <version> above should match the `catwalk` version (found with `catwalk --version`).
 
 ## Running the base image
 
