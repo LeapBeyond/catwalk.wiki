@@ -9,6 +9,8 @@ To build and push this image, use the following commands:
 $ source .env
 $ docker build . -t ${DOCKER_TAG} && docker push ${DOCKER_TAG}
 ```
+You should see `Successfully built` and `Successfully tagged` messages at the end. 
+In rare cases, a `Connection refused` error will return, see `Troubleshooting` to resolve that.  
 
 ## Running the base image
 
@@ -23,6 +25,8 @@ You can serve any example model by setting the `MODEL_PATH` environment variable
 ```bash
 $ docker run --rm -p 9090:9090 --env MODEL_PATH=catwalk/example_models/batch ${DOCKER_TAG}
 ```
+You should see `INFO in app: Initialised model` at the end. 
+Error messages such as `400 Invalid POST data` and `404 Model not found` are expected during testing, and will not impact the initialisation step.  
 
 ## Disabling the model tests
 
