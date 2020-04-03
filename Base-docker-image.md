@@ -1,16 +1,19 @@
-Model server images are based on a `catwalk` base image, built from the `Dockerfile` in the root of this repo, tagged `catwalk`.
-This image sets up the python environment including pre-installing the `catwalk` package.
+Model server images are based on the `leapbeyondgroup/catwalk` base image, built from the `Dockerfile` in the root of this repo.
+This image sets up the python environment, pre-installs the `catwalk` package, and set the RNG model as the default model to serve.
 
 ## Building the base image
 
-To build and push this image, use the following commands:
+To build and push this image, use the build script:
 
 ```bash
-$ source .env
-$ docker build . -t ${DOCKER_TAG} && docker push ${DOCKER_TAG}
+$ ./build.sh
 ```
-You should see `Successfully built` and `Successfully tagged` messages at the end. 
-In rare cases, a `Connection refused` error will return, see [Troubleshooting](https://github.com/LeapBeyond/catwalk/wiki/Troubleshooting) to resolve that.  
+
+This will build and push the base image.
+
+If you don't want to push the base image, use `./build.sh false` instead.
+
+You should see `latest: digest` or `Successfully tagged` messages at the end,depending on if you pushed or not. 
 
 ## Running the base image
 
