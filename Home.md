@@ -6,7 +6,7 @@ This wiki is for:
 * DevOps exploring ways to build and deploy model servers
 
 Here you can find documentations on:
-* [Quick start](https://github.com/LeapBeyond/catwalk/wiki/Quick-start)
+* [Quick start](https://github.com/LeapBeyond/catwalk/wiki/01-Quick-start)
 * Tutorials:
     * [How to wrap an sklearn model](https://github.com/LeapBeyond/catwalk/tree/master/tutorials/sklearn)
-    * [How to build and deploy model server images](https://github.com/LeapBeyond/catwalk/wiki/How-to-build-and-deploy-model-server-images)
+    * [How to build and deploy model server images](https://github.com/LeapBeyond/catwalk/wiki/05-How-to-build-and-deploy-model-server-images)
