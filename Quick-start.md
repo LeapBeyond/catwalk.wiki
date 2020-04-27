@@ -20,7 +20,7 @@ $ tox
 ## Simple start
 1. Install catwalk either from source or via `pip install catwalk` (#TODO: put catwalk on PyPI)
 2. Implement a `model.py` and `model.yml` by either:
-    * following [the correct interface](https://github.com/LeapBeyond/catwalk/wiki/Models);
+    * following [the correct interface](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model);
     * following the [sklearn tutorial](https://github.com/LeapBeyond/catwalk/tree/master/tutorials/sklearn), or;
     * using one of the [example models](https://github.com/LeapBeyond/catwalk/tree/master/example_models).
 3. Test your model with `catwalk test-model` and `catwalk test-server`.
