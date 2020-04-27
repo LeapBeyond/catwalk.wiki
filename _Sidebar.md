@@ -4,3 +4,4 @@
 4. [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model)
 5. [Running and testing model servers](https://github.com/LeapBeyond/catwalk/wiki/Running-and-testing-model-servers)
 6. [Building model server images](https://github.com/LeapBeyond/catwalk/wiki/Building-model-server-images)
+7. [CI/CD integration](https://github.com/LeapBeyond/catwalk/wiki/CI-CD-integration)
