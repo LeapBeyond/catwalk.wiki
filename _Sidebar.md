@@ -3,3 +3,4 @@
 3. [Docker base image](https://github.com/LeapBeyond/catwalk/wiki/Docker-base-image)
 4. [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model)
 5. [Running and testing model servers](https://github.com/LeapBeyond/catwalk/wiki/Running-and-testing-model-servers)
+6. [Building model server images](https://github.com/LeapBeyond/catwalk/wiki/Building-model-server-images)
