@@ -1,4 +1,4 @@
-> Note: it's best to make the model tests pass (see [Models](https://github.com/LeapBeyond/catwalk/wiki/Models)) before running the server
+> Note: it's best to make the model tests pass (see [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model)) before running the server
 
 ## Running a model server
 
