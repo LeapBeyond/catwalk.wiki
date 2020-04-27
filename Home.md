@@ -32,7 +32,7 @@ Want to learn more about catwalk? Here, you can find some step-by-step guides:
 * [How to build and deploy model server images](https://github.com/LeapBeyond/catwalk/wiki/05-How-to-build-and-deploy-model-server-images)
 
 And here you can find further explinations about different parts of catwalk:
-* [The base docker image](https://github.com/LeapBeyond/catwalk/wiki/02-Base-docker-image)
+* [The docker base image](https://github.com/LeapBeyond/catwalk/wiki/02-Base-docker-image)
 * [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/03-Things-to-keep-in-mind-when-building-Models)
 * [Running and testing model servers](https://github.com/LeapBeyond/catwalk/wiki/04-How-to-run-and-test-model-servers)
 * [CI/CD integration](https://github.com/LeapBeyond/catwalk/wiki/06-CI-CD-integration)
