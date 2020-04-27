@@ -27,15 +27,16 @@ If you are a **DevOps engineer** exploring ways to build and deploy production-r
 ## Learn more
 
 Want to learn more about catwalk? Here, you can find some step-by-step guides:
-* [Simple set up and quick start](https://github.com/LeapBeyond/catwalk/wiki/01-Quick-start)
+* [Simple set up and quick start](https://github.com/LeapBeyond/catwalk/wiki/Quick-start)
 * [How to wrap an sklearn model (Jupyter Notebook)](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/catwalk_sklearn_tutorial.ipynb)
 * [How to build and deploy model server images](https://github.com/LeapBeyond/catwalk/wiki/05-How-to-build-and-deploy-model-server-images)
 
 And here you can find further explinations about different parts of catwalk:
-* [The docker base image](https://github.com/LeapBeyond/catwalk/wiki/02-Base-docker-image)
-* [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/03-Things-to-keep-in-mind-when-building-Models)
-* [Running and testing model servers](https://github.com/LeapBeyond/catwalk/wiki/04-How-to-run-and-test-model-servers)
-* [CI/CD integration](https://github.com/LeapBeyond/catwalk/wiki/06-CI-CD-integration)
+* [The docker base image](https://github.com/LeapBeyond/catwalk/wiki/Docker-base-image)
+* [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model)
+* [Running and testing model servers](https://github.com/LeapBeyond/catwalk/wiki/Model-servers)
+* [Building and deploying model server images](https://github.com/LeapBeyond/catwalk/wiki/Model-server-images)
+* [CI/CD integration](https://github.com/LeapBeyond/catwalk/wiki/CI-CD-integration)
 
 ## Licensing of Catwalk
 
