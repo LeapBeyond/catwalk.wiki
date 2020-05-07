@@ -20,6 +20,25 @@ The `catwalk` package is made for:
 * Trivial to wraps models via a CI/CD pipeline
 * Model images can then be integrated and deployed into cloud services (eg. AWS, Azure)
 
+## Comparing catwalk to other packages
+
+`catwalk` is heavily influenced by several industry-leading open source projects (Amazon SageMaker, RedHat OpenShift S2I, DataBricks MLflow and Google Kubeflow).
+
+| Feature | MLflow | Kubeflow | catwalk |
+|---|---|---|---|
+| Python support | ✔️ | ✔️ | ✔️ | 
+| Other languages support | ✔️ | ❌ | ❌ | 
+| Model training | ✔️ | ✔️ | ❌ | 
+| Model serving | ✔️ | ✔️ | ✔️ | 
+| SSL support | ❌ | ✔️ | ✔️ | 
+| Docker build | ✔️ | ✔️ | ✔️ | 
+| Model deployment | ❌ | ✔️ | ❌ | 
+| CLI | ✔️ | ✔️ | ✔️ | 
+| I/O schema definition and validation | ❌ | ❌ | ✔️ | 
+| Thorough automated model testing | ❌ | ❌ | ✔️ | 
+| Debuggable server | ❌ | ❌ | ✔️ | 
+| Stateless API | ❌ | ❌ | ✔️ | 
+
 ## Learn more
 
 Want to learn more about catwalk? Here, you can find some step-by-step guides:
