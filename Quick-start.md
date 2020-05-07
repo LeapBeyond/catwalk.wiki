@@ -9,7 +9,7 @@ Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](ht
 To start using catwalk, you can follow the below steps:
 
 1. Install catwalk with `pip install lb-catwalk`
-2. Implement an example [model.py](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py)
+2. Implement an example [model.py](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py):
 
 ```python
 class Model(object):
