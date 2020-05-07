@@ -9,7 +9,6 @@ Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](ht
 To start using catwalk, you can follow the below steps:
 
 1. Install catwalk with `pip install lb-catwalk`
-
 2. Implement a `model.py`:
 
 ```python
@@ -57,8 +56,8 @@ schema:
                 type: number
 ```
 
-3. Test your model and the server with `catwalk test-model` and `catwalk test-server`.
-4. Serve your model with `catwalk serve --debug`.
-5. (Optional) Build a model server image with `catwalk build-prep` and `catwalk build`.
-6. (Optional) Test the built image with `catwalk test-image`.
-7. (Optional) Deploy with `catwalk deploy-prep` and `docker-compose up`.
+4. Test your model and the server with `catwalk test-model` and `catwalk test-server`.
+5. Serve your model with `catwalk serve --debug`.
+6. (Optional) Build a model server image with `catwalk build-prep` and `catwalk build`.
+7. (Optional) Test the built image with `catwalk test-image`.
+8. (Optional) Deploy with `catwalk deploy-prep` and `docker-compose up`.
