@@ -41,7 +41,7 @@ The `catwalk` package is made for:
 
 Want to learn more about catwalk? Here, you can find some step-by-step guides:
 * [Catwalk Tutorial](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/catwalk_sklearn_tutorial.ipynb)
-* [Quick start](https://github.com/LeapBeyond/catwalk/wiki/Quick-start)
+* [Quick Start](https://github.com/LeapBeyond/catwalk/wiki/Quick-start)
 
 And here you can find further explanations about different parts of catwalk:
 * [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model)
