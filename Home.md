@@ -34,7 +34,6 @@ The `catwalk` package is made for:
 | CLI | ✔️ | ✔️ | ✔️ | 
 | I/O schema definition and validation | ❌ | ❌ | ✔️ | 
 | Thorough automated model testing | ❌ | ❌ | ✔️ | 
-| Debuggable server | ❌ | ❌ | ✔️ | 
 | Stateless API | ❌ | ❌ | ✔️ | 
 
 ## Learn more
