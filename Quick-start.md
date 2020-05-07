@@ -28,7 +28,7 @@ class Model(object):
         return {"y": self._model.predict(X["X"]).tolist()}
 ```
 
-3. Download the pickled model weights file [model.pkl](https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.pkl)
+3. Download the model weights file [model.pkl](https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.pkl)
 4. Implement a [model.yml](https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.yml):
 
 ```yaml
