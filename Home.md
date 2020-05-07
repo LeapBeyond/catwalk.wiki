@@ -15,9 +15,9 @@ The `catwalk` package is made for:
   - Automatically tests model against test data 
   - Validates model input and output against a schema
 * Productionisation of models is handled automatically, using standardised best practices
-  - Encourages data scientists to write re-usable and modular python
   - Models have a single point of configuration
-* Models can be easily versioned and built into a deployment-ready, secure and scalable docker image.
+  - Encourages re-usable and modular python models
+* Models can be versioned and built into a deployment-ready, secure and scalable docker image.
   - Trivial to wrap models via a CI/CD pipeline
   - Model images can then be integrated and deployed into cloud services (eg. AWS, Azure)
 
