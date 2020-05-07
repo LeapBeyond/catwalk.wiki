@@ -6,7 +6,7 @@ Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](ht
 
 ## Quick start
 
-To get stuck into cat walk you can follow the below steps.
+To get thrown into the deep end and start using catwalk, you can follow the below steps:
 
 1. Install catwalk either from source or via `pip install lb-catwalk`
 2. Implement a `model.py` and `model.yml` by either:
