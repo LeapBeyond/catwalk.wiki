@@ -6,14 +6,58 @@ Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](ht
 
 ## Quick start
 
-To get thrown into the deep end and start using catwalk, you can follow the below steps:
+To start using catwalk, you can follow the below steps:
 
-1. Install catwalk either from source or via `pip install lb-catwalk`
-2. Implement a `model.py` and `model.yml` by either:
-    * following the [sklearn tutorial](https://github.com/LeapBeyond/catwalk/tree/master/tutorials/sklearn), or;
-    * using one of the [example models](https://github.com/LeapBeyond/catwalk/tree/master/example_models), or;
-    * following [the correct interface](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model).
-3. Test your model with `catwalk test-model` and `catwalk test-server`.
+1. Install catwalk with `pip install lb-catwalk`
+
+2. Implement a `model.py`:
+
+```python
+class Model(object):
+    def __init__(self, path="."):
+        with open(join(path, "model.pkl"), "rb") as fp:
+            model_artifact = pickle.load(fp)
+        self._model = model_artifact["model"]
+        self._X_test = model_artifact["X_test"]
+        self._y_test = model_artifact["y_test"]
+
+    def load_test_data(self, path=".") -> (list, list):
+        return [{"X": self._X_test.tolist()}], [{"y": self._y_test.tolist()}]
+
+    def predict(self, X) -> dict:
+        return {"y": self._model.predict(X["X"]).tolist()}
+```
+
+3. Implement a `model.yml`:
+
+```yaml
+name: "catwalk-sklearn-tutorial"
+version: "0.1.0"
+
+contact:
+  name: "Example Author"
+  email: "example@example.com"
+
+schema:
+  input:
+    type: object
+    properties:
+        X:
+            type: array
+            items:
+                type: array
+                items:
+                    type: number
+  output:
+    type: object
+    properties:
+        y:
+            type: array
+            items:
+                type: number
+```
+
+3. Test your model and the server with `catwalk test-model` and `catwalk test-server`.
 4. Serve your model with `catwalk serve --debug`.
 5. (Optional) Build a model server image with `catwalk build-prep` and `catwalk build`.
 6. (Optional) Test the built image with `catwalk test-image`.
