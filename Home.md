@@ -11,7 +11,7 @@ The `catwalk` package is made for:
 
 * Make it trivial for data scientists to get their models to production
   - `catwalk` provides a command line tool to wrap and test python models 
-* Ensures that everything thoroughly is tested (the model, server, docker image, and input/output data)
+* Ensures thorough testing (the model, server, docker image, and input/output data)
   - Automatically tests model against test data 
   - Validates model input and output against a schema
 * Productionisation of models is handled automatically, using standardised best practices
