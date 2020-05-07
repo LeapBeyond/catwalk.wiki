@@ -26,15 +26,15 @@ The `catwalk` package is made for:
 |---|---|---|---|
 | Python support | ✔️ | ✔️ | ✔️ | 
 | Other languages support | ✔️ | ❌ | ❌ | 
+| Command line tool | ✔️ | ✔️ | ✔️ | 
 | Model training | ✔️ | ✔️ | ❌ | 
+| Model testing | ❌ | ❌ | ✔️ | 
 | Model serving | ✔️ | ✔️ | ✔️ | 
+| Model I/O schema validation | ❌ | ❌ | ✔️ | 
 | SSL support | ❌ | ✔️ | ✔️ | 
+| Stateless API | ❌ | ❌ | ✔️ | 
 | Docker build | ✔️ | ✔️ | ✔️ | 
 | Model deployment | ❌ | ✔️ | ❌ | 
-| CLI | ✔️ | ✔️ | ✔️ | 
-| I/O schema definition and validation | ❌ | ❌ | ✔️ | 
-| Thorough automated model testing | ❌ | ❌ | ✔️ | 
-| Stateless API | ❌ | ❌ | ✔️ | 
 
 ## Learn more
 
