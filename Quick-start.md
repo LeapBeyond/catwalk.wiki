@@ -1,6 +1,6 @@
 A great first step is to take a look at the tutorial:
 
-* [catwalk tutorial](https://github.com/LeapBeyond/catwalk/tree/master/tutorials/sklearn)
+* [Catwalk Tutorial](https://github.com/LeapBeyond/catwalk/tree/master/tutorials/sklearn)
 
 Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/catwalk_sklearn_tutorial.ipynb) to walk you through the process of learning how to use catwalk.
 
