@@ -7,15 +7,12 @@ This wiki is for:
 
 Simply put, `catwalk` is a model wrapping and serving platform (hence the name), for your python data science models. 
 
-## What does it do?
+`catwalk` provides a simple and automated method to wrap and test a generic python-based model into a production-ready, dockerised REST API server.
 
-`catwalk` provides a simple and automated method to wrap a generic python-based model into a production-ready, dockerised REST API server.
-
-## Why should I use catwalk?
-
-If you are a **data scientist** looking for an efficient and effective way to productionise your model, `catwalk` is for you. 
-If you are a **data engineer** maintaining production servers and integrating CI/CD pipelines, `catwalk` is for you.
-If you are a **DevOps engineer** exploring ways to build and deploy production-ready servers for data science projects,  `catwalk` is for you.
+`catwalk` is for:
+* **Data scientists** looking for an efficient and effective way to productionise your model.
+* **Data engineers** maintaining production servers and integrating CI/CD pipelines.
+* **DevOps engineers** exploring ways to build and deploy production-ready servers for data science projects.
 
 ## Core offerings
 
