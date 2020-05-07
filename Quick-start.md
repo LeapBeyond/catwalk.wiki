@@ -9,10 +9,11 @@ Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](ht
 To start using catwalk, you can follow the below steps:
 
 1. Install catwalk with `pip install lb-catwalk`
-2. Implement a `model.py`:
+2. Implement an example `model.py`
 
 ```python
 class Model(object):
+    """See https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py for """
     def __init__(self, path="."):
         with open(join(path, "model.pkl"), "rb") as fp:
             model_artifact = pickle.load(fp)
@@ -27,7 +28,11 @@ class Model(object):
         return {"y": self._model.predict(X["X"]).tolist()}
 ```
 
-3. Implement a `model.yml`:
+The full version is available at https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py
+
+3. Download the pickled model weights: https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.pkl
+
+4. Implement a `model.yml`:
 
 ```yaml
 name: "catwalk-sklearn-tutorial"
@@ -56,8 +61,10 @@ schema:
                 type: number
 ```
 
-4. Test your model and the server with `catwalk test-model` and `catwalk test-server`.
-5. Serve your model with `catwalk serve --debug`.
-6. (Optional) Build a model server image with `catwalk build-prep` and `catwalk build`.
-7. (Optional) Test the built image with `catwalk test-image`.
-8. (Optional) Deploy with `catwalk deploy-prep` and `docker-compose up`.
+Also available at https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.yml
+
+5. Test your model and the server with `catwalk test-model` and `catwalk test-server`.
+6. Serve your model with `catwalk serve --debug`.
+7. (Optional) Build a model server image with `catwalk build-prep` and `catwalk build`.
+8. (Optional) Test the built image with `catwalk test-image`.
+9. (Optional) Deploy with `catwalk deploy-prep` and `docker-compose up`.
