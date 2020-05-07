@@ -10,16 +10,20 @@ The `catwalk` package is made for:
 ## What does catwalk do?
 
 * Make it trivial for data scientists to get their models to production
-  - `catwalk` provides a command line tool to wrap and test python models 
-* Ensures thorough testing (the model, server, docker image, and input/output data)
-  - Automatically tests model against test data 
-  - Validates model input and output against a schema
+* Ensure robustness with thorough testing (the model, server, docker image, and input/output data)
 * Productionisation of models is handled automatically, using standardised best practices
-  - Models have a single point of configuration
-  - Encourages re-usable and modular python models
-* Models can be versioned and built into a deployment-ready, secure and scalable docker image.
-  - Trivial to wrap models via a CI/CD pipeline
-  - Model images can then be integrated and deployed into cloud services (eg. AWS, Azure)
+* Models can be versioned and built into a deployment-ready, secure and scalable docker image
+
+This is done through the `catwalk` command line tool:
+* `catwalk test-model` tests the model against test data and I/O schema
+* `catwalk serve` wraps the model and creates a REST API that validates model input and output
+* `catwalk test-server` tests the model server
+* `catwalk build-prep` creates standard build files (Dockerfile, nginx configuration, ...)
+* `catwalk build` builds a secure and scalable docker image
+* `catwalk test-image` tests the docker image
+* `catwalk deploy-prep` creates standard deployment files (docker-compose.yml, ...)
+
+Using the above commands it is trivial to wrap models via a CI/CD pipeline for cloud deployment.
 
 ## How does catwalk compare to similar packages?
 
