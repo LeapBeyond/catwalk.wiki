@@ -7,15 +7,18 @@ The `catwalk` package is made for:
 * **Data engineers** that want to build, maintain and test production data pipelines, and
 * **Infrastructure engineers** exploring ways to deploy data science models to production.
 
-## Core offerings
+## What can catwalk do?
 
-* Wraps models using a command line tool
-* Automatically tests model outputs against test data 
+* Make it trivial for data scientists to get their models to production
+* Wraps python models to provide an API using a command line tool
+* Ensures that everything is tested (the model, server, docker image, and input/output data)
+* Validates model input and output against a schema
+* Automatically tests model against test data 
 * Models have a single point of configuration
-* Trivial to wraps models via a CI/CD pipeline
+* Trivial to wrap models via a CI/CD pipeline
 * Model images can then be integrated and deployed into cloud services (eg. AWS, Azure)
 
-## Comparing catwalk to other packages
+## How does catwalk compare to similar packages?
 
 `catwalk` is heavily influenced by several industry-leading open source projects (Amazon SageMaker, RedHat OpenShift S2I, DataBricks MLflow and Google Kubeflow).
 
@@ -37,16 +40,15 @@ The `catwalk` package is made for:
 ## Learn more
 
 Want to learn more about catwalk? Here, you can find some step-by-step guides:
-* [Simple set up and quick start](https://github.com/LeapBeyond/catwalk/wiki/Quick-start)
-* [How to wrap an sklearn model (Jupyter Notebook)](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/catwalk_sklearn_tutorial.ipynb)
-* [How to build and deploy model server images](https://github.com/LeapBeyond/catwalk/wiki/05-How-to-build-and-deploy-model-server-images)
+* [Catwalk Tutorial](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/catwalk_sklearn_tutorial.ipynb)
+* [Quick start](https://github.com/LeapBeyond/catwalk/wiki/Quick-start)
 
-And here you can find further explinations about different parts of catwalk:
-* [The docker base image](https://github.com/LeapBeyond/catwalk/wiki/Docker-base-image)
+And here you can find further explanations about different parts of catwalk:
 * [Building your own model](https://github.com/LeapBeyond/catwalk/wiki/Building-your-own-model)
 * [Running and testing model servers](https://github.com/LeapBeyond/catwalk/wiki/Model-servers)
 * [Building and deploying model server images](https://github.com/LeapBeyond/catwalk/wiki/Model-server-images)
 * [CI/CD integration](https://github.com/LeapBeyond/catwalk/wiki/CI-CD-integration)
+* [The docker base image](https://github.com/LeapBeyond/catwalk/wiki/Docker-base-image)
 
 ## Licensing of Catwalk
 
