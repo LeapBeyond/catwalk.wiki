@@ -9,14 +9,14 @@ Here you will find a jupyter notebook called [catwalk_sklearn_tutorial.ipynb](ht
 To start using catwalk, you can follow the below steps:
 
 1. Install catwalk with `pip install lb-catwalk`
-2. Implement an example `model.py`
+2. Implement an example [model.py](https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py)
 
 ```python
 class Model(object):
-    """See https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py for """
     def __init__(self, path="."):
         with open(join(path, "model.pkl"), "rb") as fp:
             model_artifact = pickle.load(fp)
+
         self._model = model_artifact["model"]
         self._X_test = model_artifact["X_test"]
         self._y_test = model_artifact["y_test"]
@@ -28,11 +28,8 @@ class Model(object):
         return {"y": self._model.predict(X["X"]).tolist()}
 ```
 
-The full version is available at https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.py
-
-3. Download the pickled model weights: https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.pkl
-
-4. Implement a `model.yml`:
+3. Download the pickled model weights file [model.pkl](https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.pkl)
+4. Implement a [model.yml](https://github.com/LeapBeyond/catwalk/raw/master/tutorials/sklearn/model.yml):
 
 ```yaml
 name: "catwalk-sklearn-tutorial"
@@ -60,8 +57,6 @@ schema:
             items:
                 type: number
 ```
-
-Also available at https://github.com/LeapBeyond/catwalk/blob/master/tutorials/sklearn/model.yml
 
 5. Test your model and the server with `catwalk test-model` and `catwalk test-server`.
 6. Serve your model with `catwalk serve --debug`.
