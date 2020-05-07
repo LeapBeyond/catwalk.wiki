@@ -14,9 +14,10 @@ The `catwalk` package is made for:
 
 ## Core offerings
 
-* Automatically wraps models via a CI/CD pipeline
-* Wraps models locally with a CLI
-* Wraps models with a single point of configuration
+* Wraps models using a command line tool
+* Automatically tests model outputs against test data 
+* Models have a single point of configuration
+* Trivial to wraps models via a CI/CD pipeline
 * Model images can then be integrated and deployed into cloud services (eg. AWS, Azure)
 
 ## Learn more
