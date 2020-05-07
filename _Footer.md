@@ -1,1 +1,1 @@
-CC BY 4.0 Copyright 2020 Leap Beyond Emerging Technologies B.V.
+Copyright 2020 Leap Beyond Emerging Technologies B.V. (CC BY 4.0 )
