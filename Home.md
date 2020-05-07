@@ -27,7 +27,7 @@ The `catwalk` package is made for:
 | Feature | MLflow | Kubeflow | catwalk |
 |---|---|---|---|
 | Python support | ✔️ | ✔️ | ✔️ | 
-| Other languages support | ✔️ | ❌ | <span style="color: green">❌</span> | 
+| Other languages support | ✔️ | ❌ | ❌ | 
 | Model training | ✔️ | ✔️ | ❌ | 
 | Model serving | ✔️ | ✔️ | ✔️ | 
 | SSL support | ❌ | ✔️ | ✔️ | 
