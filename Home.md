@@ -9,10 +9,10 @@ The `catwalk` package is made for:
 
 ## What does catwalk do?
 
-* Make it trivial for data scientists to get their models to production
+* Make it quick and easy for data scientists to get their models to production
 * Ensure robustness with thorough testing (the model, server, docker image, and input/output data)
 * Productionisation of models is handled automatically, using standardised best practices
-* Models can be versioned and built into a deployment-ready, secure and scalable docker image
+* Models can be versioned and built into a deployment-ready, secure and scalable docker images
 
 This is done through the `catwalk` command line tool:
 * `catwalk test-model` tests the model against test data and I/O schema
@@ -23,7 +23,7 @@ This is done through the `catwalk` command line tool:
 * `catwalk test-image` tests the docker image
 * `catwalk deploy-prep` creates standard deployment files (docker-compose.yml, ...)
 
-Using the above commands it is trivial to wrap models via a CI/CD pipeline for cloud deployment.
+Using the above commands you can swiftly wrap models via a CI/CD pipeline for cloud deployment.
 
 ## How does catwalk compare to similar packages?
 
