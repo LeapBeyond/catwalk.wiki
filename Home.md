@@ -25,6 +25,17 @@ This is done through the `catwalk` command line tool:
 
 Using the above commands you can swiftly wrap models via a CI/CD pipeline for cloud deployment.
 
+## Where does it fit into the Data Science Process?
+
+A data scientist can build their model however they wish, using any (pythonic) tools they like, wrap the result in catwalk, a CI pipeline can then automate test-build-test-package-test, and an engineer can then recieve a production-ready artifact to launch into production.
+
+* `catwalk` helps guide decisions on productionization
+* `catwalk` helps document and package models once they are trained
+* `catwalk` streamlines the steps from "I have a trained model" to "I have a model ready for production" into two small files and a simple CLI.
+* `catwalk` is agnostic to production environment (although by default it assumes REST communication between containers)
+* `catwalk` is agnostic to precise CI/CD tools (by default assumes dockerisation)
+* `catwalk` is agnostic to the model and training regime/environment (except for assuming python)
+
 ## How does catwalk compare to similar packages?
 
 `catwalk` is heavily influenced by several industry-leading open source projects (Amazon SageMaker, RedHat OpenShift S2I, DataBricks MLflow and Google Kubeflow).
