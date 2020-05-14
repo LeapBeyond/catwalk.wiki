@@ -32,9 +32,9 @@ A data scientist can build their model however they wish, using any (pythonic) t
 * `catwalk` helps guide decisions on productionization
 * `catwalk` helps document and package models once they are trained
 * `catwalk` streamlines the steps from "I have a trained model" to "I have a model ready for production" into two small files and a simple CLI.
-* `catwalk` is agnostic to production environment (although by default it assumes REST communication between containers)
+* `catwalk` happens before your production environment, and is agnostic to the details of the production environment (although by default it assumes REST communication between containers)
 * `catwalk` is agnostic to precise CI/CD tools (by default assumes dockerisation)
-* `catwalk` is agnostic to the model and training regime/environment (except for assuming python)
+* `catwalk` is agnostic to the model and training regime/environment (except for assuming python at the moment)
 
 ## How does catwalk compare to similar packages?
 
