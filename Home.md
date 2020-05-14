@@ -27,7 +27,7 @@ Using the above commands you can swiftly wrap models via a CI/CD pipeline for cl
 
 ## Where does it fit into the Data Science Process?
 
-A data scientist can build their model however they wish, using any (pythonic) tools they like, wrap the result in catwalk, a CI pipeline can then automate test-build-test-package-test, and an engineer can then recieve a production-ready artifact to launch into production.
+A data scientist can build their model however they wish, using any (pythonic) tools they like, then wrap the result in catwalk. A CI pipeline can then automate `test-build-test-package-test`, and an engineer or CD pipeline can receive a production-ready artifact to launch into production.
 
 * `catwalk` helps guide decisions on productionization
 * `catwalk` helps document and package models once they are trained
